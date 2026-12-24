@@ -10,7 +10,7 @@ import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.ui.SmartTourScreen
 import com.example.ui.SmartTourViewModel
-import com.example.ui.theme.MyApplicationTheme
+import com.example.ui.theme.RouteFlowTheme
 import org.osmdroid.config.Configuration
 
 class MainActivity : ComponentActivity() {
@@ -29,7 +29,7 @@ class MainActivity : ComponentActivity() {
           false -> false
           null -> isSystemInDarkTheme()
       }
-      MyApplicationTheme(darkTheme = useDarkTheme) {
+      RouteFlowTheme(darkTheme = useDarkTheme) {
         SmartTourScreen(viewModel = viewModel)
       }
     }
