@@ -14,39 +14,49 @@ import androidx.compose.ui.platform.LocalContext
 private val DarkColorScheme =
   darkColorScheme(
     primary = Color(0xFFD0BCFF),
-    secondary = Color(0xFFCCC2DC),
-    tertiary = Color(0xFFEFB8C8),
-    background = Color(0xFF141218),
-    surface = Color(0xFF1C1B1F),
     onPrimary = Color(0xFF381E72),
-    onBackground = Color(0xFFE6E1E5),
-    onSurface = Color(0xFFE6E1E5),
-    secondaryContainer = Color(0xFF332F37),
-    onSecondaryContainer = Color(0xFFE6E1E5),
     primaryContainer = Color(0xFF4F378B),
     onPrimaryContainer = Color(0xFFEADDFF),
-    outline = Color(0xFF938F99)
+    secondary = Color(0xFFCCC2DC),
+    onSecondary = Color(0xFF332D41),
+    secondaryContainer = Color(0xFF4A4458),
+    onSecondaryContainer = Color(0xFFE8DEF8),
+    tertiary = Color(0xFFEFB8C8),
+    onTertiary = Color(0xFF492532),
+    background = Color(0xFF141218),
+    onBackground = Color(0xFFE6E1E5),
+    surface = Color(0xFF141218),
+    onSurface = Color(0xFFE6E1E5),
+    surfaceVariant = Color(0xFF49454F),
+    onSurfaceVariant = Color(0xFFCAC4D0),
+    outline = Color(0xFF938F99),
+    outlineVariant = Color(0xFF49454F)
   )
 
 private val LightColorScheme =
   lightColorScheme(
     primary = Color(0xFF6750A4),
-    secondary = Color(0xFF625B71),
-    tertiary = Color(0xFF7D5260),
-    background = Color(0xFFFEF7FF),
-    surface = Color(0xFFFFFFFF),
     onPrimary = Color(0xFFFFFFFF),
-    onBackground = Color(0xFF1D1B20),
-    onSurface = Color(0xFF1D1B20),
-    secondaryContainer = Color(0xFFF3EDF7),
-    onSecondaryContainer = Color(0xFF1D1B20),
-    primaryContainer = Color(0xFFE8DEF8),
+    primaryContainer = Color(0xFFEADDFF),
     onPrimaryContainer = Color(0xFF21005D),
-    outline = Color(0xFFCAC4D0)
+    secondary = Color(0xFF625B71),
+    onSecondary = Color(0xFFFFFFFF),
+    secondaryContainer = Color(0xFFE8DEF8),
+    onSecondaryContainer = Color(0xFF1D192B),
+    tertiary = Color(0xFF7D5260),
+    onTertiary = Color(0xFFFFFFFF),
+    background = Color(0xFFFEF7FF),
+    onBackground = Color(0xFF1D1B20),
+    surface = Color(0xFFFEF7FF),
+    onSurface = Color(0xFF1D1B20),
+    surfaceVariant = Color(0xFFE7E0EC),
+    onSurfaceVariant = Color(0xFF49454F),
+    outline = Color(0xFF79747E),
+    outlineVariant = Color(0xFFCAC4D0)
   )
 
 @Composable
-fun MyApplicationTheme(
+fun RouteFlowTheme(
   darkTheme: Boolean = isSystemInDarkTheme(),
   // Enabling dynamic colors by default so the user accent theme is supported
   dynamicColor: Boolean = true,
